@@ -3,11 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cases de Sucesso | Coach'tigo</title>
-<meta name="description" content="Resultados reais de treinamentos e coaching corporativo aplicados pela Coach'tigo em empresas de Cuiabá e Várzea Grande.">
+<meta name="robots" content="noindex, nofollow">
+<title>Cases de treinamentos e palestras corporativas em Cuiabá | Coachtigo</title>
+<meta name="description" content="Trabalhos realizados pela Coachtigo: palestras, treinamentos e mapeamentos de perfil comportamental para empresas, instituições de ensino e organizações públicas.">
 <link rel="canonical" href="https://coachtigo.com.br/cases">
-<meta name="robots" content="noindex,follow">
-<!-- CONFIRMAR: página fora da navegação principal e com noindex até termos ao menos 3 cases reais documentados (desafio/solução/resultado/depoimento). Remover a tag noindex e publicar no menu quando o conteúdo chegar. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coachtigo">
+<meta property="og:title" content="Cases de treinamentos e palestras corporativas em Cuiabá | Coachtigo">
+<meta property="og:description" content="Palestras, treinamentos e mapeamentos realizados para empresas, instituições de ensino e organizações públicas.">
+<meta property="og:url" content="https://coachtigo.com.br/cases">
+<meta property="og:locale" content="pt_BR">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,38 +20,48 @@
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/sui/fundo-grade-movimento/fundo-grade-movimento.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Cases de treinamentos e palestras corporativas em Cuiabá",
+  "url": "https://coachtigo.com.br/cases",
+  "description": "Trabalhos realizados pela Coachtigo: palestras, treinamentos e mapeamentos de perfil comportamental para empresas, instituições de ensino e organizações públicas."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://coachtigo.com.br/"},
+    {"@type":"ListItem","position":2,"name":"Cases","item":"https://coachtigo.com.br/cases"}
+  ]
+}
+</script>
 </head>
 <body>
 <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
 
 <header class="site-header" data-site-header>
   <div class="container site-header__bar">
-    <a href="index.html" class="brand" aria-label="Coach'tigo — página inicial">
+    <a href="index.html" class="brand" aria-label="Coachtigo — página inicial">
       <img class="brand__symbol" src="assets/img/logo/coachtigo-symbol.png" alt="" width="34" height="34">
-      <span class="brand__wordmark">COACH<sup>'</sup>TIGO</span>
+      <span class="brand__wordmark">COACHTIGO</span>
     </a>
+
     <nav class="nav" data-nav data-mobile-open="false">
       <ul class="nav__list">
-        <li><a class="nav__link" href="sobre.html">Sobre</a></li>
-        <li class="nav__dropdown" data-dropdown data-open="false">
-          <button class="nav__dropdown-toggle" data-dropdown-toggle aria-expanded="false">
-            Soluções
-            <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#icon-chevron-down"></use></svg>
-          </button>
-          <div class="nav__dropdown-menu" role="menu">
-            <a href="servicos/treinamentos-in-company.html" role="menuitem">Treinamentos In Company</a>
-            <a href="servicos/coaching-executivo.html" role="menuitem">Coaching Executivo</a>
-            <a href="servicos/coaching-individual.html" role="menuitem">Coaching Individual (LSC / PNL / Hipnose)</a>
-            <a href="servicos/palestras.html" role="menuitem">Palestras</a>
-            <a href="servicos/workshops-diagnosticos.html" role="menuitem">Workshops &amp; Diagnósticos</a>
-            <a href="servicos/formacoes.html" role="menuitem">Formações Especializadas</a>
-          </div>
-        </li>
-        <li><a class="nav__link" href="servicos/treinamentos-in-company.html">Para Empresas</a></li>
-        <li><a class="nav__link" href="/blog/">Conteúdos</a></li>
-        <li><a class="nav__link" href="contato.html">Contato</a></li>
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="empresa.html">Empresa</a></li>
+        <li><a class="nav__link" href="treinamentos/">Treinamentos</a></li>
+        <li><a class="nav__link" href="formacoes.html">Formações</a></li>
+        <li><a class="nav__link" href="palestras.html">Palestras</a></li>
+        <li><a class="nav__link" href="cases.html" aria-current="page">Cases</a></li>
+        <li><a class="nav__link" href="blog/">Blog</a></li>
       </ul>
       <a class="btn btn--primary nav__cta" href="contato.html">Falar com um especialista →</a>
       <div class="nav__contact-mobile">
@@ -54,6 +69,7 @@
         <a href="https://wa.me/5565999673687">(65) 99967-3687 · WhatsApp</a>
       </div>
     </nav>
+
     <button class="nav__toggle" data-nav-toggle aria-label="Abrir menu" aria-expanded="false">
       <svg aria-hidden="true"><use href="assets/img/icons/sprite.svg#icon-menu"></use></svg>
     </button>
@@ -64,78 +80,637 @@
   <div class="container">
     <nav class="breadcrumbs" aria-label="Trilha de navegação">
       <a href="index.html">Home</a><span aria-hidden="true">/</span>
-      <span aria-current="page">Cases de Sucesso</span>
+      <span aria-current="page">Cases</span>
     </nav>
   </div>
 
-  <section class="section" style="padding-top:8px;">
-    <div class="container" style="max-width:720px;">
-      <span class="kicker">Cases de sucesso</span>
-      <h1 style="margin-top:8px;">Resultados que a gente pode mostrar</h1>
-      <p class="lede">Esta página está em construção — estamos reunindo desafio, solução, resultado e depoimento de clientes reais para publicar aqui. Por enquanto, veja os depoimentos disponíveis na <a href="index.html" style="color:var(--color-green);font-weight:600;">página inicial</a>.</p>
+  <!-- ============ HERO — sem foto (nenhuma das fotos de case chega a 1600px de largura); fundo marinho + grade com movimento ============ -->
+  <section class="section section--navy" style="position:relative;overflow:hidden;padding-block:var(--space-9);">
+    <div class="sui-grade" data-sui-grade data-density="24" data-grid="72" data-o1-min="0.04" data-o1-max="0.08" data-o2-min="0.08" data-o2-max="0.16" aria-hidden="true"></div>
+    <div class="container" style="position:relative;z-index:1;max-width:720px;">
+      <span class="kicker" style="color:var(--color-white);opacity:.8;">Cases e clientes</span>
+      <h1 style="margin-top:8px;color:var(--color-white);">Experiências que <span class="text-accent">conectam pessoas</span>, conhecimento e resultados.</h1>
+      <p class="lede" style="color:rgba(255,255,255,.8);margin-top:12px;">Ao longo de nossa trajetória, participamos do desenvolvimento de profissionais, líderes e equipes de organizações de diferentes segmentos. Cada projeto representa uma oportunidade de compreender desafios, compartilhar conhecimento e contribuir para o desenvolvimento humano e organizacional.</p>
+      <p style="color:rgba(255,255,255,.8);margin-top:12px;">Conheça algumas empresas que fazem parte da nossa história.</p>
     </div>
   </section>
 
+  <!-- ============ FILTRO + GRADE DE CARDS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="cases-filter" role="tablist" aria-label="Filtrar trabalhos por categoria">
+        <button class="cases-filter__btn is-active" data-cases-filter="todos" role="tab" aria-selected="true">Todos</button>
+        <button class="cases-filter__btn" data-cases-filter="palestras" role="tab" aria-selected="false">Palestras</button>
+        <button class="cases-filter__btn" data-cases-filter="treinamentos" role="tab" aria-selected="false">Treinamentos</button>
+        <button class="cases-filter__btn" data-cases-filter="mapeamento" role="tab" aria-selected="false">Mapeamento e workshops</button>
+      </div>
+      <div class="cases-gallery content-grid">
+        <a class="content-card" href="#palestra-grupo-petropolis-modal" data-case-category="palestras" data-case-open="palestra-grupo-petropolis-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Palestra</span>
+            <img src="assets/img/cases/palestra-grupo-petropolis-01.webp" alt="Palestra Grupo Petrópolis" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Palestra Grupo Petrópolis</h3>
+            <p>Palestra realizada para o Grupo Petrópolis.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#palestra-grupo-copagaz-modal" data-case-category="palestras" data-case-open="palestra-grupo-copagaz-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Palestra</span>
+            <img src="assets/img/cases/palestra-grupo-copagaz-01.webp" alt="Palestra Grupo Copagaz" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Palestra Grupo Copagaz</h3>
+            <p>Palestra realizada para o Grupo Copagaz.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#palestra-grupo-kronton-modal" data-case-category="palestras" data-case-open="palestra-grupo-kronton-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Palestra</span>
+            <img src="assets/img/cases/palestra-grupo-kronton-01.webp" alt="Palestra Grupo Kronton (Unic Pantanal)" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Palestra Grupo Kronton (Unic Pantanal)</h3>
+            <p>Palestra realizada para o Grupo Kronton, na Unic Pantanal.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#palestra-aedic-mt-modal" data-case-category="palestras" data-case-open="palestra-aedic-mt-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Palestra</span>
+            <img src="assets/img/cases/palestra-aedic-mt-01.webp" alt="Palestra AEDIC-MT" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Palestra AEDIC-MT</h3>
+            <p>Palestra realizada para a AEDIC-MT.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#mentoria-senac-rondonopolis-modal" data-case-category="treinamentos" data-case-open="mentoria-senac-rondonopolis-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Treinamento</span>
+            <img src="assets/img/cases/mentoria-senac-rondonopolis-01.webp" alt="Mentoria SENAC Rondonópolis/MT" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Mentoria SENAC Rondonópolis/MT</h3>
+            <p>Mentoria realizada em parceria com o SENAC, em Rondonópolis/MT.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#workshop-promobank-modal" data-case-category="mapeamento" data-case-open="workshop-promobank-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Mapeamento e workshop</span>
+            <img src="assets/img/cases/workshop-promobank-fortaleza-01.webp" alt="Workshop Promobank – Fortaleza/CE" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Workshop Promobank – Fortaleza/CE</h3>
+            <p>Workshop realizado para a Promobank, em Fortaleza/CE.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#mapeamento-datweb-modal" data-case-category="mapeamento" data-case-open="mapeamento-datweb-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Mapeamento e workshop</span>
+            <img src="assets/img/cases/mapeamento-perfil-datweb-01.webp" alt="Mapeamento de Perfil Comportamental – Datweb" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Mapeamento de Perfil Comportamental – Datweb</h3>
+            <p>Mapeamento de perfil comportamental (DISC) realizado para a Datweb.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#lider-coach-turma-14-modal" data-case-category="treinamentos" data-case-open="lider-coach-turma-14-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Treinamento</span>
+            <img src="assets/img/cases/lider-coach-turma-14-01.webp" alt="Líder Coach – turma 14" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Líder Coach – turma 14</h3>
+            <p>Formação Líder Coach — turma 14.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#lsc-modal" data-case-category="treinamentos" data-case-open="lsc-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Treinamento</span>
+            <img src="assets/img/cases/lsc-turma-35-01.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35)" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>LSC – Life &amp; Self Coaching (turmas 33, 34 e 35)</h3>
+            <p>LSC — Life &amp; Self Coaching, turmas 33 (Cáceres/MT), 34 e 35.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#pnl-em-vendas-modal" data-case-category="treinamentos" data-case-open="pnl-em-vendas-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Treinamento</span>
+            <img src="assets/img/cases/pnl-vendas-turma-7-01.webp" alt="PNL em Vendas (turmas 6 e 7)" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>PNL em Vendas (turmas 6 e 7)</h3>
+            <p>PNL em Vendas, turmas 6 e 7.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#infinity-saude-modal" data-case-category="palestras" data-case-open="infinity-saude-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Palestra</span>
+            <img src="assets/img/cases/infinity-saude-01.webp" alt="Infinity +Saúde" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Infinity +Saúde</h3>
+            <p>Palestra realizada para a Infinity +Saúde.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <a class="content-card" href="#escola-maria-heminia-modal" data-case-category="palestras" data-case-open="escola-maria-heminia-modal" style="cursor:pointer;" data-reveal>
+          <div class="content-card__media" style="position:relative;">
+            <span class="case-tile__type">Palestra</span>
+            <img src="assets/img/cases/escola-maria-heminia-01.webp" alt="Escola Maria Hemínia" loading="lazy">
+          </div>
+          <div class="content-card__body">
+            <h3>Escola Maria Hemínia</h3>
+            <p>Palestra realizada na Escola Maria Hemínia.</p>
+            <span class="content-card__link">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </div>
+        </a>
+
+        <p class="cases-empty" data-cases-empty hidden>Nenhum trabalho nesta categoria.</p>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="case-modal" id="palestra-grupo-petropolis-modal" data-case-modal aria-labelledby="palestra-grupo-petropolis-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="palestra-grupo-petropolis-modal-title">Palestra</span>
+        <h3 style="margin-top:4px;">Palestra Grupo Petrópolis</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/palestra-grupo-petropolis-01.webp" alt="Palestra Grupo Petrópolis — foto 1">
+          <img data-slide src="assets/img/cases/palestra-grupo-petropolis-02.webp" alt="Palestra Grupo Petrópolis — foto 2" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-petropolis-03.webp" alt="Palestra Grupo Petrópolis — foto 3" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-petropolis-04.webp" alt="Palestra Grupo Petrópolis — foto 4" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-petropolis-05.webp" alt="Palestra Grupo Petrópolis — foto 5" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 5</span>
+      </div>
+      <p class="case-modal__text">Palestra realizada para o Grupo Petrópolis. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="palestra-grupo-copagaz-modal" data-case-modal aria-labelledby="palestra-grupo-copagaz-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="palestra-grupo-copagaz-modal-title">Palestra</span>
+        <h3 style="margin-top:4px;">Palestra Grupo Copagaz</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/palestra-grupo-copagaz-01.webp" alt="Palestra Grupo Copagaz — foto 1">
+          <img data-slide src="assets/img/cases/palestra-grupo-copagaz-02.webp" alt="Palestra Grupo Copagaz — foto 2" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-copagaz-03.webp" alt="Palestra Grupo Copagaz — foto 3" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-copagaz-04.webp" alt="Palestra Grupo Copagaz — foto 4" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-copagaz-05.webp" alt="Palestra Grupo Copagaz — foto 5" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-copagaz-06.webp" alt="Palestra Grupo Copagaz — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Palestra realizada para o Grupo Copagaz. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="palestra-grupo-kronton-modal" data-case-modal aria-labelledby="palestra-grupo-kronton-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="palestra-grupo-kronton-modal-title">Palestra</span>
+        <h3 style="margin-top:4px;">Palestra Grupo Kronton (Unic Pantanal)</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/palestra-grupo-kronton-01.webp" alt="Palestra Grupo Kronton (Unic Pantanal) — foto 1">
+          <img data-slide src="assets/img/cases/palestra-grupo-kronton-02.webp" alt="Palestra Grupo Kronton (Unic Pantanal) — foto 2" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-kronton-03.webp" alt="Palestra Grupo Kronton (Unic Pantanal) — foto 3" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-kronton-04.webp" alt="Palestra Grupo Kronton (Unic Pantanal) — foto 4" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-kronton-05.webp" alt="Palestra Grupo Kronton (Unic Pantanal) — foto 5" hidden>
+          <img data-slide src="assets/img/cases/palestra-grupo-kronton-06.webp" alt="Palestra Grupo Kronton (Unic Pantanal) — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Palestra realizada para o Grupo Kronton, na Unic Pantanal. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="palestra-aedic-mt-modal" data-case-modal aria-labelledby="palestra-aedic-mt-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="palestra-aedic-mt-modal-title">Palestra</span>
+        <h3 style="margin-top:4px;">Palestra AEDIC-MT</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/palestra-aedic-mt-01.webp" alt="Palestra AEDIC-MT — foto 1">
+          <img data-slide src="assets/img/cases/palestra-aedic-mt-02.webp" alt="Palestra AEDIC-MT — foto 2" hidden>
+          <img data-slide src="assets/img/cases/palestra-aedic-mt-03.webp" alt="Palestra AEDIC-MT — foto 3" hidden>
+          <img data-slide src="assets/img/cases/palestra-aedic-mt-04.webp" alt="Palestra AEDIC-MT — foto 4" hidden>
+          <img data-slide src="assets/img/cases/palestra-aedic-mt-05.webp" alt="Palestra AEDIC-MT — foto 5" hidden>
+          <img data-slide src="assets/img/cases/palestra-aedic-mt-06.webp" alt="Palestra AEDIC-MT — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Palestra realizada para a AEDIC-MT. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="mentoria-senac-rondonopolis-modal" data-case-modal aria-labelledby="mentoria-senac-rondonopolis-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="mentoria-senac-rondonopolis-modal-title">Treinamento</span>
+        <h3 style="margin-top:4px;">Mentoria SENAC Rondonópolis/MT</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/mentoria-senac-rondonopolis-01.webp" alt="Mentoria SENAC Rondonópolis/MT — foto 1">
+          <img data-slide src="assets/img/cases/mentoria-senac-rondonopolis-02.webp" alt="Mentoria SENAC Rondonópolis/MT — foto 2" hidden>
+          <img data-slide src="assets/img/cases/mentoria-senac-rondonopolis-03.webp" alt="Mentoria SENAC Rondonópolis/MT — foto 3" hidden>
+          <img data-slide src="assets/img/cases/mentoria-senac-rondonopolis-04.webp" alt="Mentoria SENAC Rondonópolis/MT — foto 4" hidden>
+          <img data-slide src="assets/img/cases/mentoria-senac-rondonopolis-05.webp" alt="Mentoria SENAC Rondonópolis/MT — foto 5" hidden>
+          <img data-slide src="assets/img/cases/mentoria-senac-rondonopolis-06.webp" alt="Mentoria SENAC Rondonópolis/MT — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Mentoria realizada em parceria com o SENAC, em Rondonópolis/MT. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="workshop-promobank-modal" data-case-modal aria-labelledby="workshop-promobank-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="workshop-promobank-modal-title">Mapeamento e workshop</span>
+        <h3 style="margin-top:4px;">Workshop Promobank – Fortaleza/CE</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/workshop-promobank-fortaleza-01.webp" alt="Workshop Promobank – Fortaleza/CE — foto 1">
+          <img data-slide src="assets/img/cases/workshop-promobank-fortaleza-02.webp" alt="Workshop Promobank – Fortaleza/CE — foto 2" hidden>
+          <img data-slide src="assets/img/cases/workshop-promobank-fortaleza-03.webp" alt="Workshop Promobank – Fortaleza/CE — foto 3" hidden>
+          <img data-slide src="assets/img/cases/workshop-promobank-fortaleza-04.webp" alt="Workshop Promobank – Fortaleza/CE — foto 4" hidden>
+          <img data-slide src="assets/img/cases/workshop-promobank-fortaleza-05.webp" alt="Workshop Promobank – Fortaleza/CE — foto 5" hidden>
+          <img data-slide src="assets/img/cases/workshop-promobank-fortaleza-06.webp" alt="Workshop Promobank – Fortaleza/CE — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Workshop realizado para a Promobank, em Fortaleza/CE. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="mapeamento-datweb-modal" data-case-modal aria-labelledby="mapeamento-datweb-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="mapeamento-datweb-modal-title">Mapeamento e workshop</span>
+        <h3 style="margin-top:4px;">Mapeamento de Perfil Comportamental – Datweb</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/mapeamento-perfil-datweb-01.webp" alt="Mapeamento de Perfil Comportamental – Datweb — foto 1">
+          <img data-slide src="assets/img/cases/mapeamento-perfil-datweb-02.webp" alt="Mapeamento de Perfil Comportamental – Datweb — foto 2" hidden>
+          <img data-slide src="assets/img/cases/mapeamento-perfil-datweb-03.webp" alt="Mapeamento de Perfil Comportamental – Datweb — foto 3" hidden>
+          <img data-slide src="assets/img/cases/mapeamento-perfil-datweb-04.webp" alt="Mapeamento de Perfil Comportamental – Datweb — foto 4" hidden>
+          <img data-slide src="assets/img/cases/mapeamento-perfil-datweb-05.webp" alt="Mapeamento de Perfil Comportamental – Datweb — foto 5" hidden>
+          <img data-slide src="assets/img/cases/mapeamento-perfil-datweb-06.webp" alt="Mapeamento de Perfil Comportamental – Datweb — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Mapeamento de perfil comportamental (DISC) realizado para a Datweb. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="lider-coach-turma-14-modal" data-case-modal aria-labelledby="lider-coach-turma-14-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="lider-coach-turma-14-modal-title">Treinamento</span>
+        <h3 style="margin-top:4px;">Líder Coach – turma 14</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/lider-coach-turma-14-01.webp" alt="Líder Coach – turma 14 — foto 1">
+          <img data-slide src="assets/img/cases/lider-coach-turma-14-02.webp" alt="Líder Coach – turma 14 — foto 2" hidden>
+          <img data-slide src="assets/img/cases/lider-coach-turma-14-03.webp" alt="Líder Coach – turma 14 — foto 3" hidden>
+          <img data-slide src="assets/img/cases/lider-coach-turma-14-04.webp" alt="Líder Coach – turma 14 — foto 4" hidden>
+          <img data-slide src="assets/img/cases/lider-coach-turma-14-05.webp" alt="Líder Coach – turma 14 — foto 5" hidden>
+          <img data-slide src="assets/img/cases/lider-coach-turma-14-06.webp" alt="Líder Coach – turma 14 — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Formação Líder Coach — turma 14. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="lsc-modal" data-case-modal aria-labelledby="lsc-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="lsc-modal-title">Treinamento</span>
+        <h3 style="margin-top:4px;">LSC – Life &amp; Self Coaching (turmas 33, 34 e 35)</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/lsc-turma-35-01.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35) — foto 1">
+          <img data-slide src="assets/img/cases/lsc-turma-35-02.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35) — foto 2" hidden>
+          <img data-slide src="assets/img/cases/lsc-turma-34-01.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35) — foto 3" hidden>
+          <img data-slide src="assets/img/cases/lsc-turma-34-02.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35) — foto 4" hidden>
+          <img data-slide src="assets/img/cases/lsc-turma-33-caceres-01.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35) — foto 5" hidden>
+          <img data-slide src="assets/img/cases/lsc-turma-33-caceres-02.webp" alt="LSC – Life &amp; Self Coaching (turmas 33, 34 e 35) — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">LSC — Life &amp; Self Coaching, turmas 33 (Cáceres/MT), 34 e 35. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="pnl-em-vendas-modal" data-case-modal aria-labelledby="pnl-em-vendas-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="pnl-em-vendas-modal-title">Treinamento</span>
+        <h3 style="margin-top:4px;">PNL em Vendas (turmas 6 e 7)</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/pnl-vendas-turma-7-01.webp" alt="PNL em Vendas (turmas 6 e 7) — foto 1">
+          <img data-slide src="assets/img/cases/pnl-vendas-turma-7-02.webp" alt="PNL em Vendas (turmas 6 e 7) — foto 2" hidden>
+          <img data-slide src="assets/img/cases/pnl-vendas-turma-7-03.webp" alt="PNL em Vendas (turmas 6 e 7) — foto 3" hidden>
+          <img data-slide src="assets/img/cases/pnl-vendas-turma-6-01.webp" alt="PNL em Vendas (turmas 6 e 7) — foto 4" hidden>
+          <img data-slide src="assets/img/cases/pnl-vendas-turma-6-02.webp" alt="PNL em Vendas (turmas 6 e 7) — foto 5" hidden>
+          <img data-slide src="assets/img/cases/pnl-vendas-turma-6-03.webp" alt="PNL em Vendas (turmas 6 e 7) — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">PNL em Vendas, turmas 6 e 7. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="infinity-saude-modal" data-case-modal aria-labelledby="infinity-saude-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="infinity-saude-modal-title">Palestra</span>
+        <h3 style="margin-top:4px;">Infinity +Saúde</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/infinity-saude-01.webp" alt="Infinity +Saúde — foto 1">
+          <img data-slide src="assets/img/cases/infinity-saude-02.webp" alt="Infinity +Saúde — foto 2" hidden>
+          <img data-slide src="assets/img/cases/infinity-saude-03.webp" alt="Infinity +Saúde — foto 3" hidden>
+          <img data-slide src="assets/img/cases/infinity-saude-04.webp" alt="Infinity +Saúde — foto 4" hidden>
+          <img data-slide src="assets/img/cases/infinity-saude-05.webp" alt="Infinity +Saúde — foto 5" hidden>
+          <img data-slide src="assets/img/cases/infinity-saude-06.webp" alt="Infinity +Saúde — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Palestra realizada para a Infinity +Saúde. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="escola-maria-heminia-modal" data-case-modal aria-labelledby="escola-maria-heminia-modal-title">
+    <div class="case-modal__header">
+      <div>
+        <span class="kicker" id="escola-maria-heminia-modal-title">Palestra</span>
+        <h3 style="margin-top:4px;">Escola Maria Hemínia</h3>
+      </div>
+      <button type="button" class="case-modal__close" data-case-close aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-close"></use></svg></button>
+    </div>
+    <div class="case-modal__body">
+      <div class="case-modal__stage">
+          <img data-slide src="assets/img/cases/escola-maria-heminia-01.webp" alt="Escola Maria Hemínia — foto 1">
+          <img data-slide src="assets/img/cases/escola-maria-heminia-02.webp" alt="Escola Maria Hemínia — foto 2" hidden>
+          <img data-slide src="assets/img/cases/escola-maria-heminia-03.webp" alt="Escola Maria Hemínia — foto 3" hidden>
+          <img data-slide src="assets/img/cases/escola-maria-heminia-04.webp" alt="Escola Maria Hemínia — foto 4" hidden>
+          <img data-slide src="assets/img/cases/escola-maria-heminia-05.webp" alt="Escola Maria Hemínia — foto 5" hidden>
+          <img data-slide src="assets/img/cases/escola-maria-heminia-06.webp" alt="Escola Maria Hemínia — foto 6" hidden>
+        <button type="button" class="case-modal__nav case-modal__nav--prev" data-slide-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+        <button type="button" class="case-modal__nav case-modal__nav--next" data-slide-next aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        <span class="case-modal__counter" data-slide-counter>1 / 6</span>
+      </div>
+      <p class="case-modal__text">Palestra realizada na Escola Maria Hemínia. Nenhum texto adicional foi publicado para este trabalho no site anterior — a página de origem trazia só título e galeria de fotos.</p>
+    </div>
+  </dialog>
+
+
+  <!-- ============ POR ONDE JÁ PASSAMOS — logos do site antigo ============ -->
   <section class="section section--gray">
     <div class="container">
       <div class="section-head section-head--center">
-        <span class="kicker">Modelo de case</span>
-        <h2>Estrutura pronta, aguardando conteúdo real</h2>
+        <span class="kicker">Por onde já passamos</span>
+        <h2>Empresas e instituições que já receberam a Coachtigo</h2>
       </div>
-
-      <div class="cases-filter" role="tablist" aria-label="Filtrar cases por segmento">
-        <button class="cases-filter__btn is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
-        <button class="cases-filter__btn" data-filter="corporativo" role="tab" aria-selected="false">Corporativo</button>
-        <button class="cases-filter__btn" data-filter="individual" role="tab" aria-selected="false">Individual</button>
+      <div class="old-logos-grid">
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/acec.webp" alt="Logo da ACEC" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/aedic.webp" alt="Logo da AEDIC" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/agenda-assessoria.webp" alt="Logo da AGENDA ASSESSORIA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/aje.webp" alt="Logo da AJE" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/amm.webp" alt="Logo da AMM" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/amparo.webp" alt="Logo da AMPARO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/barra-do-bugres.webp" alt="Logo da BARRA DO BUGRES" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/bc-genera.webp" alt="Logo da BC GENERA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/bom-futuro.webp" alt="Logo da BOM FUTURO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/bpw.webp" alt="Logo da BPW" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/campo-novo-do-parecis.webp" alt="Logo da CAMPO NOVO DO PARECIS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/cdl-lrv.webp" alt="Logo da CDL LRV" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/cetem.webp" alt="Logo da CETEM" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/chilli-beans.webp" alt="Logo da CHILLI BEANS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/comper.webp" alt="Logo da COMPER" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/copagaz.webp" alt="Logo da COPAGAZ" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/core-mt.webp" alt="Logo da CORE MT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/datweb.webp" alt="Logo da DATWEB" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/deycon.webp" alt="Logo da DEYCON" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/facta-financeira.webp" alt="Logo da FACTA FINANCEIRA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fapan.webp" alt="Logo da FAPAN" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fausb.webp" alt="Logo da FAUSB" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fcarp.webp" alt="Logo da FCARP" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fibra-do-brasil.webp" alt="Logo da FIBRA DO BRASIL" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fiemt.webp" alt="Logo da FIEMT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fort-atacadista.webp" alt="Logo da FORT ATACADISTA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/fqm.webp" alt="Logo da FQM" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/frigo-juina.webp" alt="Logo da FRIGO JUINA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/governo-de-mt.webp" alt="Logo da GOVERNO DE MT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/grupo-fv.webp" alt="Logo da GRUPO FV" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/grupo-petropolis.webp" alt="Logo da GRUPO PETROPOLIS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/hcan.webp" alt="Logo da HCAN" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/herbalife.webp" alt="Logo da HERBALIFE" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/hospital-geral-cuiaba.webp" alt="Logo da HOSPITAL GERAL CUIABA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/hospital-julio-muller.webp" alt="Logo da HOSPITAL JULIO MULLER" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/hospital-sao-luiz.webp" alt="Logo da HOSPITAL SAO LUIZ" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/iel.webp" alt="Logo da IEL" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/ifmt.webp" alt="Logo da IFMT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/imn.webp" alt="Logo da IMN" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/instituto-machado.webp" alt="Logo da INSTITUTO MACHADO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/intercity.webp" alt="Logo da INTERCITY" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/ipiranga-do-norte.webp" alt="Logo da IPIRANGA DO NORTE" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/jbs.webp" alt="Logo da JBS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/joana-darc.webp" alt="Logo da JOANA DARC" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/kroton.webp" alt="Logo da KROTON" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/lacbom.webp" alt="Logo da LACBOM" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/ministerio-publico-do-trabalho.webp" alt="Logo da MINISTERIO PUBLICO DO TRABALHO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/nipolight.webp" alt="Logo da NIPOLIGHT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/nova-marilandia.webp" alt="Logo da NOVA MARILANDIA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/oticas-seo-filo.webp" alt="Logo da OTICAS SEO FILO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/paiaguas.webp" alt="Logo da PAIAGUAS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/pantanal-shopping.webp" alt="Logo da PANTANAL SHOPPING" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/pasqualotto.webp" alt="Logo da PASQUALOTTO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/plastibras.webp" alt="Logo da PLASTIBRAS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/pmmt.webp" alt="Logo da PMMT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/positiva-empregos.webp" alt="Logo da POSITIVA EMPREGOS" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/probeleza.webp" alt="Logo da PROBELEZA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/promobank.webp" alt="Logo da PROMOBANK" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/rede-orto.webp" alt="Logo da REDE ORTO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sci.webp" alt="Logo da SCI" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/senac.webp" alt="Logo da SENAC" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/senai.webp" alt="Logo da SENAI" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sesc.webp" alt="Logo da SESC" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sescoop.webp" alt="Logo da SESCOOP" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sesi-futuro.webp" alt="Logo da SESI FUTURO" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sesi.webp" alt="Logo da SESI" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sicredi.webp" alt="Logo da SICREDI" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/sintesmat.webp" alt="Logo da SINTESMAT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/trt.webp" alt="Logo da TRT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/tvca.webp" alt="Logo da TVCA" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/ufmt.webp" alt="Logo da UFMT" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/unic.webp" alt="Logo da UNIC" loading="lazy"></div>
+    <div class="old-logos-grid__item"><img src="assets/img/logos-antigos/unicred.webp" alt="Logo da UNICRED" loading="lazy"></div>
       </div>
-
-      <div class="cases-gallery">
-        <article class="case-tile case-tile--lg" data-segment="corporativo">
-          <div class="media media--4x3"><span class="media__label">logo do cliente</span></div>
-          <div>
-            <div class="kicker">Desafio</div>
-            <p style="margin-bottom:12px;">[a preencher]</p>
-            <div class="kicker">Solução</div>
-            <p style="margin-bottom:12px;">[a preencher]</p>
-            <div class="kicker">Resultado</div>
-            <p style="margin-bottom:12px;">[número a preencher]</p>
-            <div class="kicker">Depoimento</div>
-            <p>"[a preencher]"</p>
-          </div>
-        </article>
-
-        <article class="case-tile" data-segment="corporativo">
-          <div class="media media--4x3" style="margin:calc(var(--card-padding) * -1) calc(var(--card-padding) * -1) 16px;width:calc(100% + 40px);"><span class="media__label">logo do cliente</span></div>
-          <div class="kicker">Desafio</div>
-          <p style="margin-bottom:12px;">[a preencher]</p>
-          <div class="kicker">Resultado</div>
-          <p>[número a preencher]</p>
-        </article>
-
-        <article class="case-tile" data-segment="individual">
-          <div class="media media--4x3" style="margin:calc(var(--card-padding) * -1) calc(var(--card-padding) * -1) 16px;width:calc(100% + 40px);"><span class="media__label">logo do cliente</span></div>
-          <div class="kicker">Desafio</div>
-          <p style="margin-bottom:12px;">[a preencher]</p>
-          <div class="kicker">Resultado</div>
-          <p>[número a preencher]</p>
-        </article>
-
-        <article class="case-tile" data-segment="corporativo">
-          <div class="media media--4x3" style="margin:calc(var(--card-padding) * -1) calc(var(--card-padding) * -1) 16px;width:calc(100% + 40px);"><span class="media__label">logo do cliente</span></div>
-          <div class="kicker">Desafio</div>
-          <p style="margin-bottom:12px;">[a preencher]</p>
-          <div class="kicker">Resultado</div>
-          <p>[número a preencher]</p>
-        </article>
-      </div>
+      <!-- CONFIRMAR: autorização de uso das marcas abaixo ainda não confirmada com o cliente (mesma pendência já registrada para os logos da Home) -->
     </div>
   </section>
 
-  <section class="section section--navy" style="text-align:center;">
-    <div class="container" style="max-width:560px;">
-      <h2>Quer que sua empresa seja o próximo case?</h2>
-      <div class="hero__actions" style="justify-content:center;margin-top:24px;">
-        <a href="contato.html" class="btn btn--primary">Falar com a equipe</a>
+  <!-- ============ VÍDEOS E DEPOIMENTOS — reservado; mostra só o que existe (5 depoimentos do LSC) ============ -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <span class="kicker">Depoimentos</span>
+        <h2>Quem já passou pelo método</h2>
+      </div>
+      <div class="carousel" data-carousel data-carousel-autoplay="8000">
+        <div class="carousel__track" data-carousel-track>
+          <div class="testimonial">
+            <p>Eu tinha o poder dentro de mim. Depois que fiz o LSC — Life &amp; Self Coaching — descobri como usar as ferramentas que há em mim.</p>
+            <div class="testimonial__meta">
+              <div class="testimonial__avatar" aria-hidden="true">AC</div>
+              <div>
+                <div class="testimonial__author">Auricarla Carpes Carvalho</div>
+                <div class="testimonial__role">Analista de crédito</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p>O desafio de parar de gastar sem necessidade me fez entrar num mundo de dívidas. O LSC foi o investimento mais barato em termos financeiros e o maior em termos de valorização pessoal.</p>
+            <div class="testimonial__meta">
+              <div class="testimonial__avatar" aria-hidden="true">IM</div>
+              <div>
+                <div class="testimonial__author">Ivanete Machado</div>
+                <div class="testimonial__role">Gerente comercial</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p>Desde que saí do curso, tive certeza que havia participado de uma das mais gratificantes experiências da minha vida.</p>
+            <div class="testimonial__meta">
+              <div class="testimonial__avatar" aria-hidden="true">LC</div>
+              <div>
+                <div class="testimonial__author">Luiz Carmagos</div>
+                <div class="testimonial__role">Auditor TCE</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p>Não tinha a ideia de como meus medos me impossibilitavam de tomar decisões. Hoje sou uma outra pessoa, muito diferente e melhor.</p>
+            <div class="testimonial__meta">
+              <div class="testimonial__avatar" aria-hidden="true">RM</div>
+              <div>
+                <div class="testimonial__author">Rafaela Mamedes</div>
+                <div class="testimonial__role">Relacionamento e vendas</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p>Fiz o curso junto com a minha família. Incrível como as coisas mudaram em casa — mudanças positivas, melhores, para o bem.</p>
+            <div class="testimonial__meta">
+              <div class="testimonial__avatar" aria-hidden="true">RL</div>
+              <div>
+                <div class="testimonial__author">Rafael Lisco</div>
+                <div class="testimonial__role">Estudante</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel__controls">
+          <button class="carousel__btn" data-carousel-prev aria-label="Depoimento anterior"><svg><use href="assets/img/icons/sprite.svg#icon-arrow-left"></use></svg></button>
+          <span class="carousel__counter" data-carousel-counter>01 / 05</span>
+          <div class="carousel__progress-track"><div class="carousel__progress-bar" data-carousel-progress></div></div>
+          <button class="carousel__btn" data-carousel-next aria-label="Próximo depoimento"><svg><use href="assets/img/icons/sprite.svg#icon-arrow-right"></use></svg></button>
+        </div>
+      </div>
+      <!-- CONFIRMAR: vídeos de depoimentos/cases sugeridos pelo PDF do cliente ainda não foram enviados — ver pendências -->
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL (mesmo componente da Home) ============ -->
+  <section class="section section--navy cta-final">
+    <div class="sui-grade" data-sui-grade data-density="24" data-grid="72" data-o1-min="0.04" data-o1-max="0.08" data-o2-min="0.08" data-o2-max="0.16" aria-hidden="true"></div>
+    <div class="container cta-final__inner">
+      <span class="kicker" style="color:var(--color-white);opacity:.8;">Vamos conversar?</span>
+      <h2 style="margin-top:var(--space-2);">Conte-nos qual é o desafio da sua organização.</h2>
+      <p style="margin-top:var(--space-2);color:rgba(255,255,255,.75);">Vamos construir juntos uma solução.</p>
+      <div class="hero__actions" style="justify-content:center;margin-top:var(--space-4);">
+        <a href="contato.html" class="btn btn--primary">Falar com a Coachtigo →</a>
+        <a href="https://wa.me/5565999673687?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Coachtigo%20e%20quero%20saber%20mais." target="_blank" rel="noopener" class="btn btn--secondary-white cta-final__whatsapp">
+          <svg><use href="assets/img/icons/sprite.svg#icon-whatsapp"></use></svg> WhatsApp
+        </a>
       </div>
     </div>
   </section>
@@ -145,36 +720,53 @@
   <div class="site-footer__top">
     <div class="container site-footer__grid">
       <div>
-        <a href="index.html" class="brand" aria-label="Coach'tigo — página inicial">
+        <a href="index.html" class="brand" aria-label="Coachtigo — página inicial">
           <img class="brand__symbol" src="assets/img/logo/coachtigo-symbol.png" alt="" width="30" height="30">
-          <span class="brand__wordmark" style="font-size:18px;">COACH<sup>'</sup>TIGO</span>
+          <span class="brand__wordmark" style="font-size:18px;">COACHTIGO</span>
         </a>
-        <p style="margin-top:12px;max-width:32ch;color:rgba(255,255,255,.75);font-size:14px;">Desenvolvimento humano que gera resultados.</p>
+        <p style="margin-top:12px;max-width:32ch;color:rgba(255,255,255,.75);font-size:14px;">Plantando novas ideias. Desenvolvendo pessoas. Transformando comportamentos.</p>
+        <!-- CONFIRMAR: a Coachtigo tem LinkedIn/YouTube ativos? Ícones já prontos no sprite (icon-linkedin/icon-youtube), só faltam os links reais — não adicionei href adivinhado pra não linkar perfil errado -->
         <div style="display:flex;gap:12px;margin-top:16px;">
           <a href="https://www.instagram.com/coachtigo" aria-label="Instagram" target="_blank" rel="noopener"><svg style="width:22px;height:22px;color:var(--color-white);"><use href="assets/img/icons/sprite.svg#icon-instagram"></use></svg></a>
           <a href="https://web.whatsapp.com/send?phone=5565999673687" aria-label="WhatsApp" target="_blank" rel="noopener"><svg style="width:22px;height:22px;color:var(--color-white);"><use href="assets/img/icons/sprite.svg#icon-whatsapp"></use></svg></a>
         </div>
       </div>
       <div>
-        <div class="site-footer__heading">Soluções</div>
+        <div class="site-footer__heading">Treinamentos</div>
         <ul class="site-footer__list">
-          <li><a href="servicos/treinamentos-in-company.html">Treinamentos In Company</a></li>
-          <li><a href="servicos/coaching-executivo.html">Coaching Executivo</a></li>
-          <li><a href="servicos/coaching-individual.html">Coaching Individual</a></li>
-          <li><a href="servicos/palestras.html">Palestras</a></li>
-          <li><a href="servicos/workshops-diagnosticos.html">Workshops &amp; Diagnósticos</a></li>
-          <li><a href="servicos/formacoes.html">Formações Especializadas</a></li>
+          <li><a href="treinamentos/">Treinamentos corporativos</a></li>
+          <li><a href="treinamentos/#lideranca-gestao-pessoas">Liderança e Gestão de Pessoas</a></li>
+          <li><a href="treinamentos/mapeamento-disc.html">Mapeamento Comportamental</a></li>
+          <li><a href="treinamentos/#nr1">NR-1</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="site-footer__heading">Formações</div>
+        <ul class="site-footer__list">
+          <li><a href="treinamentos/lsc.html">LSC – Life &amp; Self Coaching</a></li>
+          <li><a href="formacoes.html#lider-coach">Líder Coach</a></li>
+          <li><a href="formacoes.html#pnl-em-vendas">PNL em Vendas</a></li>
+          <li><a href="formacoes.html#hipnose">Hipnose</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="site-footer__heading">Palestras</div>
+        <ul class="site-footer__list">
+          <li><a href="palestras.html#voce-e-o-que-voce-pensa">Você é o que você pensa</a></li>
+          <li><a href="palestras.html#aqui-por-que">E você está aqui por quê?</a></li>
+          <li><a href="palestras.html#emocao-compra-razao-valida">Emoção compra, razão valida</a></li>
+          <li><a href="palestras.html#lideranca-emocional">Gestão e Liderança Emocional</a></li>
+          <li><a href="palestras.html#quem-faz-100">Quem faz 100% está na média</a></li>
+          <li><a href="palestras.html#reinventando-se">Reinventando-se</a></li>
         </ul>
       </div>
       <div>
         <div class="site-footer__heading">Empresa</div>
         <ul class="site-footer__list">
-          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="empresa.html">Empresa</a></li>
+          <li><a href="cases.html">Cases</a></li>
+          <li><a href="blog/">Blog</a></li>
           <li><a href="contato.html">Contato</a></li>
-        </ul>
-        <div class="site-footer__heading" style="margin-top:var(--space-3);">Conteúdos</div>
-        <ul class="site-footer__list">
-          <li><a href="/blog/">Blog</a></li>
         </ul>
       </div>
       <div>
@@ -190,12 +782,13 @@
   </div>
   <div class="site-footer__bottom">
     <div class="container">
-      <span>© 2026 Coach'tigo</span>
+      <span>© 2026 Coachtigo</span>
+      <!-- Política de Privacidade / Termos — CONFIRMAR se essas páginas existem antes de linkar (ver relatório de pendências) -->
     </div>
   </div>
 </footer>
 
-<a class="whatsapp-float" href="https://wa.me/5565999673687?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Coach'tigo%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+<a class="whatsapp-float" href="https://wa.me/5565999673687?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Coachtigo%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <svg aria-hidden="true"><use href="assets/img/icons/sprite.svg#icon-whatsapp"></use></svg>
 </a>
 
@@ -208,5 +801,6 @@
 </script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/motion.js"></script>
+<script src="assets/sui/fundo-grade-movimento/fundo-grade-movimento.js"></script>
 </body>
 </html>
