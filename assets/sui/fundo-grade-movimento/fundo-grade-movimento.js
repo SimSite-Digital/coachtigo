@@ -125,7 +125,7 @@
       b.style.setProperty('--sui-dur', (12 + Math.random() * 14).toFixed(1) + 's');
       b.style.setProperty('--sui-delay', (-Math.random() * 12).toFixed(1) + 's');
       // faixas de opacidade parametrizaveis via data-o1-min/max e data-o2-min/max
-      // (projeto Coach'tigo: faixas navy pedem blocos mais discretos que o padrao da lib)
+      // (projeto Coachtigo: faixas navy pedem blocos mais discretos que o padrao da lib)
       var o1min = util.num(d.o1Min, 0.06), o1max = util.num(d.o1Max, 0.14);
       var o2min = util.num(d.o2Min, 0.22), o2max = util.num(d.o2Max, 0.44);
       b.style.setProperty('--sui-o1', (o1min + Math.random() * (o1max - o1min)).toFixed(2));

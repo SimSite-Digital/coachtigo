@@ -1,6 +1,6 @@
 <?php
 /**
- * Coach'tigo — endpoint de formulário (lógica Rio Bravo / padrão SimSite)
+ * Coachtigo — endpoint de formulário (lógica Rio Bravo / padrão SimSite)
  * Recebe o POST do formulário, valida, envia e-mail para a equipe,
  * grava um log local e devolve JSON para o front (main.js abre o WhatsApp
  * com a mensagem pré-preenchida após o sucesso).
